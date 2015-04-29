@@ -26,7 +26,8 @@ Download the JAR file:
 
 Download two example files containing DNA sequences (1kB each):
 
-    $ wget http://jdna.googlecode.com/svn/JDNA/inp_ex.raw http://jdna.googlecode.com/svn/JDNA/ref_ex.raw
+    $ wget https://github.com/Camandros/jdna/blob/master/JDNA/inp_ex.raw
+    $ wget https://github.com/Camandros/jdna/blob/master/JDNA/ref_ex.raw
 
 Execute the JDNA to compress the input sequence:
 
